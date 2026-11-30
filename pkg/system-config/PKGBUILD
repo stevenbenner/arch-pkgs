@@ -20,14 +20,14 @@ url='https://github.com/stevenbenner/arch-pkgs'
 license=('none')
 source=(
 	'etc-locale.conf'
-	'sudo-wheel'
-	'ssh_known_hosts'
-	'paccache.hook'
 	'mirrorupgrade.hook'
 	'network-25-br0-ethernet.network'
 	'network-25-br0.netdev'
 	'network-25-br0.network'
+	'paccache.hook'
 	'resolved-fallback-dns.conf'
+	'ssh_known_hosts'
+	'sudo-wheel'
 	'xorg-20-nvidia.conf'
 	'xorg-50-mouse-acceleration.conf'
 )
