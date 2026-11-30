@@ -31,19 +31,16 @@ source=(
 	'xorg-20-nvidia.conf'
 	'xorg-50-mouse-acceleration.conf'
 )
-sha256sums=(
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-	'SKIP'
-)
+sha256sums=()
+
+populate_checksums() {
+	local file
+	# skip hash verification of all source files
+	for file in "${source[@]}"; do
+		sha256sums+=('SKIP')
+	done
+}
+populate_checksums
 
 package_system-config-base() {
 	pkgdesc='Base system configuration'
