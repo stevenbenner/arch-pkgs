@@ -25,6 +25,7 @@ source=(
 	'network-25-br0.netdev'
 	'network-25-br0.network'
 	'paccache.hook'
+	'podman-registries.conf'
 	'resolved-fallback-dns.conf'
 	'ssh_known_hosts'
 	'sudo-wheel'
@@ -192,6 +193,7 @@ package_system-config-devel() {
 		'meld'                      # visual diff and merge tool
 		'namcap'                    # pacman package analyzer
 		'npm'                       # node.js package manager
+		'podman'                    # container management system
 		'rsync'                     # remote file copying tool
 		'rust'                      # rust language compiler/utilities
 		'shellcheck'                # shell script analysis tool
@@ -200,6 +202,8 @@ package_system-config-devel() {
 		'tokei'                     # source code line counter and report tool
 		'valgrind'                  # memory leak finder
 	)
+
+	install -Dm0644 podman-registries.conf "$pkgdir/etc/containers/registries.conf.d/10-unqualified-search-registries.conf"
 }
 
 package_system-config-gnome() {
